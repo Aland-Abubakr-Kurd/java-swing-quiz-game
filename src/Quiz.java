@@ -1,3 +1,8 @@
+// Based on a tutorial by Bro Code
+// Original video: https://youtu.be/wk1Fbqh7Tew
+// I do not claim ownership of the original code.
+// You may notice some slight modifications, but the core logic remains largely the same as in the original tutorial.
+
 import java.awt.Color;
 import java.awt.Font;
 import java.awt.event.*;
@@ -9,10 +14,6 @@ import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JTextArea;
 import javax.swing.JTextField;
-
-// Based on a tutorial by Bro Code
-// Original video: https://youtu.be/wk1Fbqh7Tew
-// You may notice some slight modifications, but the core logic remains largely the same as in the original tutorial.
 
 // The Quiz class handles the GUI, the game logic, and the timers.
 // Implements ActionListener to detect button clicks.

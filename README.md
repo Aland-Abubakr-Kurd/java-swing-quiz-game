@@ -50,9 +50,3 @@ You may notice some slight modifications, but the core logic remains largely the
 2. Open the project in your IDE
 
 3. Run the `QuizGame.java` file
-
----
-
-## • License
-
-This project is licensed under the MIT License — feel free to use and modify it with proper credit.
